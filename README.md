@@ -11,7 +11,7 @@ Undergraduate at Shanghai Jiao Tong University ('27). Interested in LLM evaluati
 
 ### Side Quests & Odd Jobs
 - Shipped a single-file browser mini-game simulating Chinese grad-school recommendation admissions ([Baoyan Simulator](https://baoyanmoniqi.com)); reached `1,000+` DAU organically.(保研模拟器)
-- Made an AIGC Thanos short（灭霸短视频） video that passed `100k+` views on a single clip.
+- Made an AIGC Thanos short（灭霸短视频） video that passed `200k+` views on a single clip.
 - Worked as a Forward Deployed Engineer in county-town factories.
 - 10-year Hearthstone player, `300+` Steam library, lifelong swimmer.
 
